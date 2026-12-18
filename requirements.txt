@@ -19,3 +19,6 @@ segno
 pillow
 
 streamlit
+
+# Voice recognition
+resemblyzer==0.1.4
