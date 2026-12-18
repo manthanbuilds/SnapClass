@@ -12,6 +12,7 @@ setuptools<70.0.0
 # Database
 supabase
 bcrypt
+python-dotenv
 
 
 segno
